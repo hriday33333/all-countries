@@ -1,0 +1,28 @@
+.country {
+  /* border: 2px solid salmon; */
+  margin: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.05),
+    /* প্রায় transparent white */ rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.1)
+  );
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4); /* soft shadow */
+  border-radius: 10px; /* কোণের গোলাকার করার জন্য */
+}
+.color {
+  font-size: 40px;
+  color: white;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+.country-visited {
+  background-color: black;
+}
+.color2 {
+  font-size: 15px;
+  color: white;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
